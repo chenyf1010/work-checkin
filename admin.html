@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📊 打卡记录管理导出</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 全部打卡记录导出</h1>
+            <p>管理员导出全部打卡记录</p>
+        </header>
+
+        <main>
+            <div id="dataContainer">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>时间</th>
+                            <th>工号</th>
+                            <th>客户单位</th>
+                            <th>拜访内容</th>
+                            <th>照片</th>
+                        </tr>
+                    </thead>
+                    <tbody id="dataBody">
+                    </tbody>
+                </table>
+            </div>
+        </main>
+        <br>
+        <button id="exportBtn">导出 CSV</button>
+    </div>
+
+    <script src="js/cloud.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
